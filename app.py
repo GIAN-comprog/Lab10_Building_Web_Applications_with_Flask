@@ -45,7 +45,7 @@ def load_user(user_id):
 # Home route
 @app.route('/')
 def home():
-    return render_template('home.html', name="Riyuki C. Cardenas", section="BSECE-1C")
+    return render_template('home.html', name="Gian Joshua A. Bernardo", section="BSECE-1C")
 
 # About page
 @app.route('/about')
